@@ -1,0 +1,257 @@
+{
+  "title": "Gestione delle pratiche dello sportello",
+  "description": "Consultazione delle richieste dei cittadini con stato, scadenza e riepiloghi operativi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche dello sportello",
+      "description": "Elenco delle richieste con scadenze imminenti e stato di lavorazione.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In attesa di verifica",
+          "value": "6"
+        },
+        {
+          "label": "In scadenza entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2701",
+          "Nubi Lume",
+          "Certificato di residenza",
+          "In verifica",
+          "18/06/2026"
+        ],
+        [
+          "SP-2702",
+          "Vela Rugiada",
+          "Permesso di sosta",
+          "Da integrare",
+          "19/06/2026"
+        ],
+        [
+          "SP-2703",
+          "Lumo Brina",
+          "Iscrizione al servizio",
+          "Ricevuta",
+          "20/06/2026"
+        ],
+        [
+          "SP-2704",
+          "Nubi Ametista",
+          "Attestazione anagrafica",
+          "In lavorazione",
+          "20/06/2026"
+        ],
+        [
+          "SP-2705",
+          "Vela Cedro",
+          "Contributo utenze",
+          "Da integrare",
+          "21/06/2026"
+        ],
+        [
+          "SP-2706",
+          "Lumo Smeraldo",
+          "Permesso di sosta",
+          "In verifica",
+          "22/06/2026"
+        ],
+        [
+          "SP-2707",
+          "Nubi Perla",
+          "Certificato di residenza",
+          "Ricevuta",
+          "23/06/2026"
+        ],
+        [
+          "SP-2708",
+          "Vela Corallo",
+          "Iscrizione al servizio",
+          "In lavorazione",
+          "24/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "scadenze-pratiche",
+      "title": "Scadenze e priorità",
+      "description": "Pratiche ordinate per scadenza, per facilitare la pianificazione delle verifiche.",
+      "metrics": [
+        {
+          "label": "Scadenze oggi",
+          "value": "2"
+        },
+        {
+          "label": "Scadenze prossimi 3 giorni",
+          "value": "5"
+        },
+        {
+          "label": "Scadute",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2694",
+          "Contributo utenze",
+          "In verifica",
+          "17/06/2026"
+        ],
+        [
+          "SP-2701",
+          "Certificato di residenza",
+          "In verifica",
+          "18/06/2026"
+        ],
+        [
+          "SP-2702",
+          "Permesso di sosta",
+          "Da integrare",
+          "19/06/2026"
+        ],
+        [
+          "SP-2703",
+          "Iscrizione al servizio",
+          "Ricevuta",
+          "20/06/2026"
+        ],
+        [
+          "SP-2704",
+          "Attestazione anagrafica",
+          "In lavorazione",
+          "20/06/2026"
+        ],
+        [
+          "SP-2705",
+          "Contributo utenze",
+          "Da integrare",
+          "21/06/2026"
+        ],
+        [
+          "SP-2706",
+          "Permesso di sosta",
+          "In verifica",
+          "22/06/2026"
+        ],
+        [
+          "SP-2707",
+          "Certificato di residenza",
+          "Ricevuta",
+          "23/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "richieste-da-integrare",
+      "title": "Richieste da integrare",
+      "description": "Richieste in attesa di informazioni aggiuntive, con attività necessarie per il completamento.",
+      "metrics": [
+        {
+          "label": "Da integrare",
+          "value": "6"
+        },
+        {
+          "label": "In attesa da oltre 5 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Completate oggi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Integrazione richiesta",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2702",
+          "Vela Rugiada",
+          "Conferma del periodo richiesto",
+          "Da integrare",
+          "19/06/2026"
+        ],
+        [
+          "SP-2705",
+          "Vela Cedro",
+          "Indicazione della fascia di utenza",
+          "Da integrare",
+          "21/06/2026"
+        ],
+        [
+          "SP-2698",
+          "Lumo Turchese",
+          "Precisazione dell'indirizzo di servizio",
+          "Da integrare",
+          "22/06/2026"
+        ],
+        [
+          "SP-2699",
+          "Nubi Lavanda",
+          "Scelta della modalità di ritiro",
+          "Da integrare",
+          "23/06/2026"
+        ],
+        [
+          "SP-2709",
+          "Vela Ambra",
+          "Conferma dei dati della richiesta",
+          "Da integrare",
+          "24/06/2026"
+        ],
+        [
+          "SP-2710",
+          "Lumo Giada",
+          "Indicazione della data di decorrenza",
+          "Da integrare",
+          "25/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Integrazione richiesta",
+        "Stato",
+        "Scadenza"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
